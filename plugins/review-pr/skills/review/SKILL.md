@@ -33,3 +33,4 @@ Use this skill when reviewing pull requests, code diffs, or patch sets.
 - Could it break type expectations, data flow, or permissions?
 - Are user-facing messages and copy consistent?
 - Is the code covered by tests that would fail if the bug is introduced?
+- Would production issues be observable through logs, metrics, or alerts?
