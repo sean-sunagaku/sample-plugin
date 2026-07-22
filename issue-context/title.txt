@@ -1,0 +1,1 @@
+review Skillのリファクタリング案を作成する（Codex本の動作検証）
