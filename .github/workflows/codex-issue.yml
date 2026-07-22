@@ -12,7 +12,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Issue本文をデータファイルへ書き出す
         env:
@@ -76,7 +76,7 @@ jobs:
           } > "$report_path"
 
       - name: Issueコンテキストを検証用artifactとして保存
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: issue-context-${{ github.event.issue.number }}
           path: issue-context/
@@ -85,6 +85,7 @@ jobs:
       - name: 変更をPull Requestとして作成
         uses: peter-evans/create-pull-request@v8
         with:
+          add-paths: docs/refactoring-proposal-issue-${{ github.event.issue.number }}.md
           branch: codex/issue-${{ github.event.issue.number }}
           title: 'Codex: Issue #${{ github.event.issue.number }} の対応'
           body: |
